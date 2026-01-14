@@ -1,0 +1,9 @@
+# OpenRouter API Configuration
+# Copy this file to openrouter.conf and add your API key
+#
+# Get your API key from: https://openrouter.ai/keys
+#
+# IMPORTANT: Never commit your actual openrouter.conf file to version control!
+# Add openrouter.conf to your .gitignore
+
+OPENROUTER_API_KEY=sk-or-v1-your-api-key-here

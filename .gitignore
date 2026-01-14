@@ -1,0 +1,26 @@
+# API Keys and sensitive configuration
+openrouter.conf
+
+# Results (optional - uncomment to exclude)
+# results/
+
+# Logs
+*.log
+
+# Editor files
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+results/*.csv
+SparkGBX-benchmark.md
+
+# IA prompts
+CLAUDE.md
+.claude/
